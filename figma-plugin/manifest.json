@@ -1,0 +1,15 @@
+{
+  "name": "Patta \u2014 Workora Task 7 Builder",
+  "id": "1288420367194425061",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

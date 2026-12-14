@@ -1,0 +1,22 @@
+Patta — browser verification (not Figma or human usability testing)
+
+PASS — Onboarding 1
+PASS — Drag left advances onboarding
+PASS — Next advances to onboarding 3
+PASS — Get started opens home
+PASS — Card hover
+PASS — Sort opens overlay
+PASS — Outside tap closes sort
+PASS — Whole Peace lily card opens detail
+PASS — Back returns Home
+PASS — Reminder switch turns green
+PASS — Sheet opens and backdrop dims
+PASS — A little selected
+PASS — Normal selected exclusively
+PASS — Save shows confirmation
+PASS — Timed return shows full bar
+PASS — Skip goes Home
+PASS — No JavaScript errors
+
+Human usability tests: not conducted.
+Native Figma prototype: not verified due to Starter tool call limit.
